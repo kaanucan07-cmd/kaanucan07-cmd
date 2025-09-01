@@ -1,0 +1,136 @@
+<!doctype html>
+<!--
+  NEDEN BU DOSYA? (index.html)
+  - QR menünün gövdesi: müşteri burayı görür.
+  - "index.html" adı tarayıcıların varsayılan olarak açtığı ana sayfadır.
+  - Her adımı anlaman için satır içi açıklamalar ekledim.
+-->
+<html lang="tr">
+<head>
+  <!-- Karakter seti Türkçe karakterleri doğru göstermek için utf-8 -->
+  <meta charset="utf-8" />
+  <!-- Mobilde ekrana sığması için responsive ayar -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tatlıcı QR Menü</title>
+  <!-- Harici stil dosyamız. Tasarımı HTML'den ayırmak düzeni kolaylaştırır. -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Üst kısım: marka adı ve kısa bilgi -->
+  <header class="site-header">
+    <h1 class="brand">Ovalı Dondurma</h1>
+    <p class="tagline">Günlük taze tatlılar • 01.09.2025 güncel</p>
+  </header>
+
+  <!-- Ana içerik alanı: menü kategorileri ve ürünler -->
+  <main class="container">
+    <!-- NEDEN <section>? -->
+    <!-- Her kategori (ör. Sütlü Tatlılar) ayrı bir bölüm. Erişilebilirlik ve düzen için. -->
+    <section id="sutlu" aria-labelledby="sutlu-heading">
+      <h2 id="sutlu-heading">Dondurma Çeşitlerimiz</h2>
+
+      <!-- NEDEN <article>? -->
+      <!-- Her ürün bağımsız bir içerik parçası; ekran okuyucular için anlamlı. -->
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Kavunlu</h3>
+        </div>
+        <div class="item-price">30 TL</div>
+      </article>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Çikolatalı</h3>
+        </div>
+        <div class="item-price">30 TL</div>
+      </article>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Limonlu</h3>
+        </div>
+        <div class="item-price">30 TL</div>
+      </article>
+   
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Vanilyalı</h3>
+        </div>
+        <div class="item-price">30 TL</div>
+      </article>
+  
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Bal Badem</h3>
+        </div>
+        <div class="item-price">30 TL</div>
+      </article>
+    </section>
+      
+
+    <section id="serbetli" aria-labelledby="serbetli-heading">
+      <h2 id="serbetli-heading">Şerbetli Tatlılar</h2>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Fıstıklı Baklava (Porsiyon)</h3>
+          <p class="item-desc">İnce katmanlı, Antep fıstıklı.</p>
+        </div>
+        <div class="item-price">150 TL</div>
+      </article>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Cevizli Baklava</h3>
+          <p class="item-desc">El yapımı tadında, Taze.</p>
+        </div>
+        <div class="item-price">100 TL</div>
+      </article>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Künefe</h3>
+          <p class="item-desc">Taze pişirim (10-12 dk sürer). </p>
+        </div>
+        <div class="item-price">170 TL</div>
+      </article>
+    </section>
+
+    <section id="icecek" aria-labelledby="icecek-heading">
+      <h2 id="icecek-heading">İçecekler</h2>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Çay</h3>
+          <p class="item-desc">Demleme.</p>
+        </div>
+        <div class="item-price">15 TL</div>
+      </article>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Türk Kahvesi</h3>
+          <p class="item-desc">Şeker tercihi sorulur.</p>
+        </div>
+        <div class="item-price">45 TL</div>
+      </article>
+
+      <article class="item">
+        <div class="item-main">
+          <h3 class="item-title">Meşrubatlar(Kutu)</h3>
+          <p class="item-desc">350 ml.</p>
+        </div>
+        <div class="item-price">60 TL</div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Alt kısım: adres/iletişim ve yasal küçük yazı -->
+  <footer class="site-footer">
+    <p>Adres: Örnek Cad. No:12, İzmir</p>
+    <p>Telefon: <a href="tel:+905551112233">+90 555 111 22 33</a></p>
+    <!-- NEDEN küçük yazı? Fiyat değişebilir uyarısı müşteriyi bilgilendirir. -->
+    <small>Fiyatlarımıza KDV dahildir. Değişiklik yapılabilir.</small>
+  </footer>
+</body>
+</html>

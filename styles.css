@@ -1,0 +1,121 @@
+/* 
+  NEDEN BU DOSYA? (styles.css)
+  - Tüm görünüm ayarlarını (renk, yazı tipi, boşluk) HTML'den ayırırız.
+  - Böylece tasarım ile içerik karışmaz, güncellemesi kolaylaşır.
+*/
+
+/* Temel görünüm ayarları */
+:root {
+  --bg: #fffdf9;
+  --ink: #1d1d1f;
+  --muted: #6b6b6b;
+  --brand: #9c2f2f; /* tatlıcı hissi veren sıcak kırmızı */
+  --card: #ffffff;
+  --shadow: 0 6px 24px rgba(0,0,0,.06);
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+/* Üst başlık */
+.site-header {
+  padding: 28px 20px 12px;
+  text-align: center;
+}
+
+.brand {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: .5px;
+  color: var(--brand);
+}
+
+.tagline {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Sayfa genişliği ve hizalama */
+.container {
+  width: min(960px, 92vw);
+  margin: 12px auto 48px;
+  display: grid;
+  gap: 28px;
+}
+
+/* Kategori başlıkları */
+h2 {
+  margin: 20px 6px 10px;
+  font-size: 22px;
+  border-bottom: 2px solid rgba(0,0,0,.06);
+  padding-bottom: 6px;
+}
+
+/* Ürün kartı */
+.item {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+  margin: 10px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.item-main {
+  min-width: 0; /* uzun başlıklarda taşmayı kontrol eder */
+}
+
+.item-title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.item-desc {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.item-price {
+  font-weight: 700;
+  font-size: 18px;
+  margin-left: 16px;
+  white-space: nowrap;
+}
+
+/* Alt bilgi */
+.site-footer {
+  text-align: center;
+  padding: 28px 16px 48px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Yazdırma (PDF) için basitleştirme */
+@media print {
+  .site-header, .site-footer {
+    text-align: left;
+    padding: 0;
+  }
+  body {
+    background: #ffffff;
+  }
+  .item {
+    box-shadow: none;
+    border: 1px solid #e5e5e5;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
